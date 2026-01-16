@@ -1,0 +1,7 @@
+# Book Management System Requirements
+# No external dependencies required - uses only Python standard library
+# Python 3.7+ recommended
+
+# For development/testing (optional):
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
