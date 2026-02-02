@@ -1,33 +1,40 @@
 # AI Web Scraper & Summarizer
 
-This project fetches content from URLs or emails, cleans the text, and uses Azure OpenAI to generate concise summaries.
-It outputs structured JSON and displays results in a Streamlit interface.
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.30%2B-red.svg)](https://streamlit.io)
+[![pydantic](https://img.shields.io/badge/pydantic-2.0%2B-orange.svg)](https://pydantic.dev/)
 
-## System Architecture
+An enterprise-style web scraping and summarization tool that extracts the main content from a URL and uses Azure
+OpenAI to generate a structured, high-quality summary. This project emphasizes production-level reliability through
+robust error handling and strict data validation.
 
-![System Design](system_design.png)
+## Key Features
 
-This diagram shows the flow of the AI Web Scraper & Summarizer:
-User → Streamlit UI → Fetch Agent → Clean & Validate → Azure OpenAI → JSON Output
+- **Graceful Error Handling**: Intelligently handles common web scraping issues like HTTP errors (e.g., 403
+  Forbidden), timeouts, and invalid URLs without crashing.
+- **Structured & Validated AI Output**: Uses Pydantic to enforce a strict schema for the AI's output, guaranteeing
+  data integrity and consistency before it's saved or displayed.
+- **Interactive & Responsive UI**: Built with Streamlit, the UI provides a polished user experience with real-time
+  progress bars, status updates, and disabled buttons during processing.
+- **Clean Content Extraction**: Implements heuristics to separate the main article text from boilerplate content
+  like navbars, footers, and ads.
+- **Database Caching**: Automatically saves successful summaries to a local SQLite database to prevent
+  re-processing the same URL, saving time and API costs.
+- **Professional Readme & Setup**: Includes a `.env.example` and clear setup instructions for easy project
+  replication.
 
+## Technologies Used
 
-**Features**
-- Input URL or paste email text
-- Web scraping and text cleaning
-- AI-powered summarization (bullets + short paragraph)
-- JSON structured output
-- Error handling for network/parsing failures
-- Optional: save summaries locally or in database
+- **Backend**: Python
+- **Frontend**: Streamlit
+- **AI Model**: Azure OpenAI (GPT series)
+- **Data Validation**: Pydantic
+- **Web Scraping**: Requests, BeautifulSoup4
+- **Database**: SQLite
 
-**Tech Stack**
-- Python, Streamlit
-- Requests, BeautifulSoup4
-- Azure OpenAI API
-- JSON for structured output
-- Optional: SQLite/PostgreSQL, Pinecone
+## Setup & Installation
 
-**How to Run**
-1. Clone the repository
-2. Install dependencies: pip install -r requirements.txt
-3. Set Azure OpenAI API key
-4. Run Streamlit: streamlit run app.py
+1. **Clone the Repository**
+   ```bash
+   git clone https://github.com/PresicaPinto/agentic_ai.git
+   cd agentic_ai/src/w7/ai_web_scraper
