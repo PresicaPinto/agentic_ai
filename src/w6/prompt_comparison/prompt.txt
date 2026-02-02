@@ -1,0 +1,1 @@
+Explain the importance of system architecture in Generative AI applications.

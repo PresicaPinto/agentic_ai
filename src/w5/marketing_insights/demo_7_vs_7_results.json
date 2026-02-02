@@ -1,0 +1,251 @@
+{
+  "baseline": {
+    "results": [
+      {
+        "feedback": "Love the product! Amazing quality and fast delivery.",
+        "complexity": "Simple",
+        "analysis": {
+          "sentiment": "Positive",
+          "themes": [
+            "Quality",
+            "Delivery Speed"
+          ],
+          "complaints": [],
+          "suggestions": []
+        },
+        "time": 0.0
+      },
+      {
+        "feedback": "The app crashes every time I try to open it. Frustrating!",
+        "complexity": "Simple",
+        "analysis": {
+          "sentiment": "Negative",
+          "themes": [
+            "App Stability"
+          ],
+          "complaints": [],
+          "suggestions": []
+        },
+        "time": 0.0
+      },
+      {
+        "feedback": "Good product but shipping was slow. 3/5 stars.",
+        "complexity": "Moderate",
+        "analysis": {
+          "sentiment": "Neutral",
+          "themes": [
+            "Delivery Speed"
+          ],
+          "complaints": [],
+          "suggestions": []
+        },
+        "time": 0.0
+      },
+      {
+        "feedback": "Why is it so expensive??? Also when will you fix the login bug that's been there for 6 months?? The app keeps crashing and I can't access my account. This is unacceptable!",
+        "complexity": "Complex",
+        "analysis": {
+          "sentiment": "Negative",
+          "themes": [
+            "App Stability",
+            "Pricing"
+          ],
+          "complaints": [],
+          "suggestions": []
+        },
+        "time": 0.0
+      },
+      {
+        "feedback": "I love everything except the price. And the shipping was slow. But quality is great. Customer service was helpful though. So mixed feelings.",
+        "complexity": "Moderate",
+        "analysis": {
+          "sentiment": "Positive",
+          "themes": [
+            "Quality",
+            "Customer Service",
+            "Delivery Speed",
+            "Pricing"
+          ],
+          "complaints": [],
+          "suggestions": []
+        },
+        "time": 0.0
+      },
+      {
+        "feedback": "Worst customer service. Waited 2 hours for nothing.",
+        "complexity": "Simple",
+        "analysis": {
+          "sentiment": "Negative",
+          "themes": [
+            "Customer Service"
+          ],
+          "complaints": [],
+          "suggestions": []
+        },
+        "time": 0.0
+      },
+      {
+        "feedback": "The new update is fantastic. Feature X saves me so much time!",
+        "complexity": "Simple",
+        "analysis": {
+          "sentiment": "Positive",
+          "themes": [
+            "General"
+          ],
+          "complaints": [],
+          "suggestions": []
+        },
+        "time": 0.0
+      }
+    ],
+    "total_time": 0.0,
+    "avg_time": 0.0,
+    "cost": 0
+  },
+  "azure": {
+    "results": [
+      {
+        "feedback": "Love the product! Amazing quality and fast delivery.",
+        "complexity": "Simple",
+        "analysis": {
+          "sentiment": "Positive",
+          "themes": [
+            "product quality",
+            "delivery speed"
+          ],
+          "complaints": [],
+          "suggestions": []
+        },
+        "time": 2.7798874378204346
+      },
+      {
+        "feedback": "The app crashes every time I try to open it. Frustrating!",
+        "complexity": "Simple",
+        "analysis": {
+          "sentiment": "Negative",
+          "themes": [
+            "app stability",
+            "usability"
+          ],
+          "complaints": [
+            "app crashes on launch"
+          ],
+          "suggestions": [
+            "fix app crashing issue"
+          ]
+        },
+        "time": 1.291649580001831
+      },
+      {
+        "feedback": "Good product but shipping was slow. 3/5 stars.",
+        "complexity": "Moderate",
+        "analysis": {
+          "sentiment": "Neutral",
+          "themes": [
+            "product quality",
+            "shipping"
+          ],
+          "complaints": [
+            "slow shipping"
+          ],
+          "suggestions": [
+            "improve shipping speed"
+          ]
+        },
+        "time": 1.2639358043670654
+      },
+      {
+        "feedback": "Why is it so expensive??? Also when will you fix the login bug that's been there for 6 months?? The app keeps crashing and I can't access my account. This is unacceptable!",
+        "complexity": "Complex",
+        "analysis": {
+          "sentiment": "Negative",
+          "themes": [
+            "Pricing",
+            "Login Issues",
+            "App Stability",
+            "Account Access"
+          ],
+          "complaints": [
+            "High price",
+            "Login bug unresolved for 6 months",
+            "App crashes",
+            "Cannot access account"
+          ],
+          "suggestions": [
+            "Lower the price",
+            "Fix the login bug",
+            "Improve app stability"
+          ]
+        },
+        "time": 1.5927081108093262
+      },
+      {
+        "feedback": "I love everything except the price. And the shipping was slow. But quality is great. Customer service was helpful though. So mixed feelings.",
+        "complexity": "Moderate",
+        "analysis": {
+          "sentiment": "Neutral",
+          "themes": [
+            "price",
+            "shipping",
+            "quality",
+            "customer service"
+          ],
+          "complaints": [
+            "high price",
+            "slow shipping"
+          ],
+          "suggestions": [
+            "lower the price",
+            "improve shipping speed"
+          ]
+        },
+        "time": 1.2955656051635742
+      },
+      {
+        "feedback": "Worst customer service. Waited 2 hours for nothing.",
+        "complexity": "Simple",
+        "analysis": {
+          "sentiment": "Negative",
+          "themes": [
+            "customer service",
+            "waiting time"
+          ],
+          "complaints": [
+            "poor customer service",
+            "long waiting time",
+            "service not delivered"
+          ],
+          "suggestions": [
+            "reduce waiting time",
+            "improve customer service responsiveness"
+          ]
+        },
+        "time": 1.4647271633148193
+      },
+      {
+        "feedback": "The new update is fantastic. Feature X saves me so much time!",
+        "complexity": "Simple",
+        "analysis": {
+          "sentiment": "Positive",
+          "themes": [
+            "update",
+            "Feature X",
+            "time-saving"
+          ],
+          "complaints": [],
+          "suggestions": []
+        },
+        "time": 1.250950813293457
+      }
+    ],
+    "total_time": 10.939424514770508,
+    "avg_time": 1.562774930681501,
+    "cost": 0.014
+  },
+  "summary": {
+    "baseline_wins": 4,
+    "azure_wins": 1,
+    "ties": 2,
+    "overall_winner": "BASELINE"
+  }
+}

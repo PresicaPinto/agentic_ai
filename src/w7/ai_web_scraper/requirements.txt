@@ -1,0 +1,8 @@
+streamlit
+beautifulsoup4
+python-dotenv
+azure-search-documents
+azure-core
+openai
+lxml
+pydantic

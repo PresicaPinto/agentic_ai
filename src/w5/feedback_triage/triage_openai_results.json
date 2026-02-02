@@ -1,0 +1,242 @@
+[
+  {
+    "message": "My payment failed twice and I was charged! This is unacceptable!",
+    "triage": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "The customer is reporting a payment issue and expressing strong dissatisfaction, which requires urgent attention."
+    },
+    "processing_time_seconds": 14.26
+  },
+  {
+    "message": "The app has been crashing for 3 days. When will you fix this???",
+    "triage": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "The customer reports a persistent app crash, indicating a service outage and urgent language."
+    },
+    "processing_time_seconds": 1.04
+  },
+  {
+    "message": "I've been waiting for my refund for 2 weeks. Horrible service!",
+    "triage": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "The customer is upset about a delayed refund, which is a payment issue and requires urgent attention."
+    },
+    "processing_time_seconds": 1.07
+  },
+  {
+    "message": "Your support team was rude and unhelpful. Very disappointed.",
+    "triage": {
+      "category": "Complaint",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The customer is expressing dissatisfaction with support staff, which requires a response but is not high urgency."
+    },
+    "processing_time_seconds": 1.49
+  },
+  {
+    "message": "The product broke after 1 day. Complete waste of money.",
+    "triage": {
+      "category": "Complaint",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The customer is unhappy with a broken product, which is a complaint requiring a response but is not high urgency."
+    },
+    "processing_time_seconds": 1.14
+  },
+  {
+    "message": "Can you please add dark mode? My eyes hurt at night.",
+    "triage": {
+      "category": "Feature Request",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The customer is requesting a new feature (dark mode) and expressing discomfort, but it is not an urgent or critical issue."
+    },
+    "processing_time_seconds": 1.42
+  },
+  {
+    "message": "It would be great to have export to PDF functionality.",
+    "triage": {
+      "category": "Feature Request",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The customer is requesting a new feature, which is typically of medium urgency and requires a response."
+    },
+    "processing_time_seconds": 1.04
+  },
+  {
+    "message": "Please add integration with Google Calendar.",
+    "triage": {
+      "category": "Feature Request",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The customer is requesting new functionality and this is a standard feature request with medium urgency."
+    },
+    "processing_time_seconds": 1.07
+  },
+  {
+    "message": "Feature request: Allow multiple users on one account.",
+    "triage": {
+      "category": "Feature Request",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The customer is requesting new functionality and this typically requires a response to acknowledge the suggestion."
+    },
+    "processing_time_seconds": 1.1
+  },
+  {
+    "message": "Can you add a bulk edit feature? Would save so much time.",
+    "triage": {
+      "category": "Feature Request",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The customer is requesting a new bulk edit feature, which is a common feature request and should be acknowledged."
+    },
+    "processing_time_seconds": 1.12
+  },
+  {
+    "message": "Love the new update! Amazing work team!",
+    "triage": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "The message is positive feedback with no action required beyond possible auto-response."
+    },
+    "processing_time_seconds": 1.11
+  },
+  {
+    "message": "Thank you for the quick response. Great customer service!",
+    "triage": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "The message is a compliment and does not require a response."
+    },
+    "processing_time_seconds": 0.99
+  },
+  {
+    "message": "This app has changed my life. So grateful!",
+    "triage": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "The message is a compliment with no request or issue, so no action is needed beyond possible auto-response."
+    },
+    "processing_time_seconds": 1.26
+  },
+  {
+    "message": "Best product I've ever used. Keep it up!",
+    "triage": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "The message is a compliment with no request or issue, so no response is needed."
+    },
+    "processing_time_seconds": 1.11
+  },
+  {
+    "message": "Your team is awesome. Problem solved in minutes!",
+    "triage": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "The message is positive feedback and does not require a response."
+    },
+    "processing_time_seconds": 1.11
+  },
+  {
+    "message": "How do I reset my password?",
+    "triage": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "The customer is asking for information about resetting their password, which is a general question."
+    },
+    "processing_time_seconds": 1.01
+  },
+  {
+    "message": "What are your pricing plans?",
+    "triage": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "The customer is asking for information about pricing, which is a general question and does not require urgent attention."
+    },
+    "processing_time_seconds": 1.12
+  },
+  {
+    "message": "Is there a mobile app available?",
+    "triage": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "The customer is asking for information about a mobile app, which is a general question and does not require urgent attention."
+    },
+    "processing_time_seconds": 1.08
+  },
+  {
+    "message": "How can I contact support?",
+    "triage": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "The customer is asking for information and there is no indication of urgency."
+    },
+    "processing_time_seconds": 1.1
+  },
+  {
+    "message": "Does this work with Mac?",
+    "triage": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "The customer is asking for information about compatibility, which is a general question and not urgent."
+    },
+    "processing_time_seconds": 1.13
+  },
+  {
+    "message": "Hi.",
+    "triage": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "The message is a general greeting and may be the start of a conversation, requiring a response."
+    },
+    "processing_time_seconds": 1.04
+  },
+  {
+    "message": "I love the app but it keeps crashing. Also when is dark mode coming?? And I was charged twice but my account still shows pending. Please help ASAP! This is urgent!",
+    "triage": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "The message reports a payment issue and uses urgent language, which requires escalation."
+    },
+    "processing_time_seconds": 1.35
+  },
+  {
+    "message": "Quick question: how do I export data? Also great app by the way!",
+    "triage": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "The customer is asking for information about exporting data and also provided praise, but the main action required is to answer their question."
+    },
+    "processing_time_seconds": 1.28
+  },
+  {
+    "message": "Feature request: add dark mode. Also there's a bug with login. And thank you for the quick refund last time!",
+    "triage": {
+      "category": "Feature Request",
+      "urgency": "Medium",
+      "action": "Forward",
+      "reasoning": "The message includes a feature request (dark mode) and a bug report (login issue), both of which are medium urgency and should be forwarded to the appropriate teams."
+    },
+    "processing_time_seconds": 1.17
+  }
+]

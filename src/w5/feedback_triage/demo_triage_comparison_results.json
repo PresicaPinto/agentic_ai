@@ -1,0 +1,262 @@
+[
+  {
+    "message": "My payment failed twice and I was charged! This is unacceptable!",
+    "complexity": "Moderate",
+    "complexity_score": 1,
+    "baseline": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "Classified as Complaint with High urgency based on keyword matching",
+      "time": 0.0
+    },
+    "azure": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "The customer experienced a payment failure and was incorrectly charged, which requires immediate attention to resolve the financial issue.",
+      "time": 2.82
+    },
+    "matches": {
+      "category": true,
+      "urgency": true,
+      "action": true
+    },
+    "winner": "TIE",
+    "recommendation": "TIE (Similar results - Baseline recommended for speed & cost)"
+  },
+  {
+    "message": "Can you please add dark mode? My eyes hurt at night.",
+    "complexity": "Simple",
+    "complexity_score": 0,
+    "baseline": {
+      "category": "Feature Request",
+      "urgency": "Low",
+      "action": "Forward",
+      "reasoning": "Classified as Feature Request with Low urgency based on keyword matching",
+      "time": 0.0
+    },
+    "azure": {
+      "category": "Feature Request",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The user is requesting a new feature (dark mode) and expressing discomfort, so a response is appropriate.",
+      "time": 1.53
+    },
+    "matches": {
+      "category": true,
+      "urgency": false,
+      "action": false
+    },
+    "winner": "TIE",
+    "recommendation": "TIE (Simple message - different classifications, Azure may be more accurate)"
+  },
+  {
+    "message": "Love the new update! Amazing work team!",
+    "complexity": "Moderate",
+    "complexity_score": 1,
+    "baseline": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "Classified as Praise with Low urgency based on keyword matching",
+      "time": 0.0
+    },
+    "azure": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "The message expresses positive feedback about the new update, so a simple acknowledgment is appropriate.",
+      "time": 1.14
+    },
+    "matches": {
+      "category": true,
+      "urgency": true,
+      "action": false
+    },
+    "winner": "TIE",
+    "recommendation": "TIE (Similar results - Baseline recommended for speed & cost)"
+  },
+  {
+    "message": "How do I reset my password?",
+    "complexity": "Simple",
+    "complexity_score": 0,
+    "baseline": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "Classified as Question with Low urgency based on keyword matching",
+      "time": 0.0
+    },
+    "azure": {
+      "category": "Question",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The user is asking for help with resetting their password, which requires a timely response.",
+      "time": 1.1
+    },
+    "matches": {
+      "category": true,
+      "urgency": false,
+      "action": true
+    },
+    "winner": "TIE",
+    "recommendation": "TIE (Simple message - different classifications, Azure may be more accurate)"
+  },
+  {
+    "message": "The app has been crashing for 3 days. When will you fix this???",
+    "complexity": "Moderate",
+    "complexity_score": 2,
+    "baseline": {
+      "category": "Complaint",
+      "urgency": "Medium",
+      "action": "Escalate",
+      "reasoning": "Classified as Complaint with Medium urgency based on keyword matching",
+      "time": 0.0
+    },
+    "azure": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "The user is experiencing repeated app crashes over several days and is demanding a resolution, indicating a critical issue.",
+      "time": 1.1
+    },
+    "matches": {
+      "category": true,
+      "urgency": false,
+      "action": true
+    },
+    "winner": "TIE",
+    "recommendation": "TIE (Similar results - Baseline recommended for speed & cost)"
+  },
+  {
+    "message": "Thank you for the quick response. Great customer service!",
+    "complexity": "Simple",
+    "complexity_score": 0,
+    "baseline": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "Classified as Praise with Low urgency based on keyword matching",
+      "time": 0.0
+    },
+    "azure": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "The message is positive feedback and does not require a response or further action.",
+      "time": 1.06
+    },
+    "matches": {
+      "category": true,
+      "urgency": true,
+      "action": true
+    },
+    "winner": "BASELINE",
+    "recommendation": "BASELINE WINS (Simple message - both agree, 0x FASTER & FREE)"
+  },
+  {
+    "message": "I've been waiting for my refund for 2 weeks. Horrible service!",
+    "complexity": "Simple",
+    "complexity_score": 0,
+    "baseline": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "Classified as Question with Low urgency based on keyword matching",
+      "time": 0.0
+    },
+    "azure": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "The customer is upset about a delayed refund and expresses strong dissatisfaction, requiring urgent attention.",
+      "time": 1.11
+    },
+    "matches": {
+      "category": false,
+      "urgency": false,
+      "action": false
+    },
+    "winner": "TIE",
+    "recommendation": "TIE (Simple message - different classifications, Azure may be more accurate)"
+  },
+  {
+    "message": "Feature request: Allow multiple users on one account.",
+    "complexity": "Simple",
+    "complexity_score": 0,
+    "baseline": {
+      "category": "Feature Request",
+      "urgency": "Low",
+      "action": "Forward",
+      "reasoning": "Classified as Feature Request with Low urgency based on keyword matching",
+      "time": 0.0
+    },
+    "azure": {
+      "category": "Feature Request",
+      "urgency": "Medium",
+      "action": "Forward",
+      "reasoning": "The user is requesting a new feature that should be reviewed by the product development team.",
+      "time": 1.09
+    },
+    "matches": {
+      "category": true,
+      "urgency": false,
+      "action": true
+    },
+    "winner": "TIE",
+    "recommendation": "TIE (Simple message - different classifications, Azure may be more accurate)"
+  },
+  {
+    "message": "What are your pricing plans?",
+    "complexity": "Simple",
+    "complexity_score": 0,
+    "baseline": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "Classified as Question with Low urgency based on keyword matching",
+      "time": 0.0
+    },
+    "azure": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "The customer is inquiring about pricing, which is informational and not urgent.",
+      "time": 1.18
+    },
+    "matches": {
+      "category": true,
+      "urgency": true,
+      "action": true
+    },
+    "winner": "BASELINE",
+    "recommendation": "BASELINE WINS (Simple message - both agree, 0x FASTER & FREE)"
+  },
+  {
+    "message": "I love the app but it keeps crashing. Also when is dark mode coming?? And I was charged twice but my account still shows pending. Please help ASAP! This is urgent!",
+    "complexity": "Complex",
+    "complexity_score": 3,
+    "baseline": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "Classified as Complaint with High urgency based on keyword matching",
+      "time": 0.0
+    },
+    "azure": {
+      "category": "Complaint",
+      "urgency": "High",
+      "action": "Escalate",
+      "reasoning": "The message reports app crashes, a billing issue, and requests urgent help, indicating a critical user problem that needs immediate attention.",
+      "time": 11.18
+    },
+    "matches": {
+      "category": true,
+      "urgency": true,
+      "action": true
+    },
+    "winner": "AZURE",
+    "recommendation": "AZURE OPENAI WINS (Complex message - better reasoning & context understanding)"
+  }
+]

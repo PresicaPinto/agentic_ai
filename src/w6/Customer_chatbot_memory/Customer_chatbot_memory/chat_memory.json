@@ -1,0 +1,24 @@
+{
+    "01": [
+        {
+            "issue_type": "Billing",
+            "issue": "I want to return this phone and get a refund",
+            "response": "Thank you for reaching out regarding your Oppo F21 return request. I\u2019m here to help! To proceed with your return and refund, please confirm if the phone is unused and in its original packaging, along with the purchase date. If you have the order number handy, kindly share it as well. Once we receive these details, I will guide you through the next steps and provide the return instructions. If you have any questions, please let me know\u2014I\u2019m happy to assist!",
+            "status": "open"
+        },
+        {
+            "issue_type": "Billing",
+            "issue": "still not got \n",
+            "response": "Thank you for reaching out regarding your Oppo F21 return and refund. I apologize for the delay. Could you please confirm if you have already shipped the phone back to us? If so, kindly provide your order number and any tracking details you may have. This will help us check the status and expedite your refund process. If you haven\u2019t sent the phone yet, please let me know so I can guide you through the return steps. We appreciate your patience and are here to assist you every step of the way.",
+            "status": "open"
+        }
+    ],
+    "5": [
+        {
+            "issue_type": "Technical",
+            "issue": "its not working  properly",
+            "response": "Thank you for reaching out. I\u2019m sorry to hear your HP laptop isn\u2019t working properly. Could you please provide more details about the issue? For example, are you experiencing problems with startup, performance, display, or something else? Any error messages or recent changes can also help us assist you better. In the meantime, try restarting your laptop and ensuring all cables and connections are secure. If the problem persists, please let us know the specific symptoms so we can guide you with the appropriate troubleshooting steps. We\u2019re here to help!",
+            "status": "open"
+        }
+    ]
+}

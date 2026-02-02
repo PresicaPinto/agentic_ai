@@ -1,0 +1,24 @@
+{
+    "Pinto1234": [
+        {
+            "issue_type": "Billing",
+            "issue": "broadband is not working what should i do",
+            "response": "Thank you for reaching out. I understand your broadband is not working. Although you selected \"Billing\" as the issue type, if your concern is about connectivity, please try restarting your modem/router and check all cables. If the issue is related to billing (e.g., service suspended due to payment), please log in to your account to verify your payment status or let us know if you need assistance with your bill. \n\nIf the problem persists, please provide more details about the issue so we can assist you further. Thank you for your patience.",
+            "status": "open"
+        }
+    ],
+    "1234": [
+        {
+            "issue_type": "Technical",
+            "issue": "Yout api key is not working  properly",
+            "response": "Thank you for reaching out. I\u2019m sorry to hear you\u2019re experiencing issues with your Azure API key. To assist you better, could you please provide more details about the error message you\u2019re receiving or the specific functionality that isn\u2019t working? In the meantime, please ensure your API key is active, has not expired, and that you have the necessary permissions. Also, double-check that you\u2019re using the correct endpoint and key in your requests. If the issue persists, please share any relevant error codes or logs, and I\u2019ll be happy to help further.",
+            "status": "open"
+        },
+        {
+            "issue_type": "Technical",
+            "issue": "i have been trying to connect through email or phone but there is no reposnse\n",
+            "response": "Thank you for reaching out and I apologize for the inconvenience you've experienced trying to connect via email or phone. I understand how important it is to get timely support. Regarding your Azure API key issue, could you please provide more details about the error message or functionality that isn\u2019t working? In the meantime, please ensure your API key is active, not expired, and that you have the necessary permissions. Double-check you\u2019re using the correct endpoint and key in your requests. If the issue persists, please share any relevant error codes or logs, and I\u2019ll be happy to assist you further.",
+            "status": "open"
+        }
+    ]
+}

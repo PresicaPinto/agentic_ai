@@ -14,7 +14,7 @@ from openai import AzureOpenAI
 # SETUP
 # -------------------------------------------------------------------------
 
-load_dotenv()
+load_dotenv('../../.env')
 
 # Storage Config
 STORAGE_ACCOUNT_URL = os.getenv("AZURE_STORAGE_ACCOUNT_URL")

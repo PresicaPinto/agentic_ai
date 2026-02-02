@@ -1,0 +1,269 @@
+[
+  {
+    "feedback": "Love the product! Amazing quality and fast delivery.",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Quality",
+        "Delivery Speed"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Best customer service I've ever experienced. Thank you!",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Customer Service"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "The new update is fantastic. Feature X saves me so much time!",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Features"
+      ],
+      "complaints": [],
+      "suggestions": [
+        "update is fantastic. Feature X saves me"
+      ]
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Incredible value for money. Highly recommended!",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Pricing"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "You guys are awesome! Problem solved in minutes.",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "General"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "The app crashes every time I try to open it. Frustrating!",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "App Stability"
+      ],
+      "complaints": [
+        "The app crashes every time I",
+        "to open it. Frustrating!"
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Worst customer service. Waited 2 hours for nothing.",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Customer Service"
+      ],
+      "complaints": [
+        "Worst customer service. Waited"
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Price is ridiculous for this quality. Demanding refund!",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Quality",
+        "Pricing"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Shipping took 3 weeks. Never ordering again.",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Delivery Speed"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Complete waste of money. Does not work as advertised.",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Pricing"
+      ],
+      "complaints": [
+        "Complete waste of money. Does"
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Good product but shipping was slow. 3/5 stars.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [
+        "Delivery Speed"
+      ],
+      "complaints": [
+        "but shipping was slow. 3/5 stars."
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "The app is okay but needs more features.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [
+        "App Stability",
+        "Features"
+      ],
+      "complaints": [],
+      "suggestions": [
+        "is okay but needs more features.",
+        "but needs more features."
+      ]
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Nice interface but too expensive for what you get.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [
+        "Pricing",
+        "User Interface"
+      ],
+      "complaints": [
+        "interface but too expensive for what you"
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Great quality but terrible customer support.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [
+        "Quality",
+        "Customer Service"
+      ],
+      "complaints": [
+        "Great quality but terrible customer support."
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Average product. Nothing special, nothing bad.",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "General"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Ok.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [
+        "General"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Why is it so expensive??? Also when will you fix the login bug that's been there for 6 months?? The app keeps crashing and I can't access my account. This is unacceptable!",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "App Stability",
+        "Pricing"
+      ],
+      "complaints": [
+        "is it so expensive??? Also when will",
+        "The app keeps crashing and I can't",
+        "fix the login bug that's been there",
+        "account. This is unacceptable!"
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "I love everything except the price. And the shipping was slow. But quality is great. Customer service was helpful though. So mixed feelings.",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Quality",
+        "Customer Service",
+        "Delivery Speed",
+        "Pricing"
+      ],
+      "complaints": [
+        "the shipping was slow. But quality is"
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.0
+  },
+  {
+    "feedback": "Feature request: Please add dark mode. Also would love to see export functionality.",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Features",
+        "User Interface"
+      ],
+      "complaints": [],
+      "suggestions": [
+        "Feature request: Please add dark mode. Also",
+        "Feature request: Please add dark",
+        "Feature request: Please add"
+      ]
+    },
+    "processing_time_seconds": 0.0
+  }
+]

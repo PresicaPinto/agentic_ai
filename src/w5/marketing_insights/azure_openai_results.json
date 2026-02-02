@@ -1,0 +1,303 @@
+[
+  {
+    "feedback": "Love the product! Amazing quality and fast delivery.",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Quality",
+        "Delivery Speed"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 2.75
+  },
+  {
+    "feedback": "Best customer service I've ever experienced. Thank you!",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Customer Service"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.9
+  },
+  {
+    "feedback": "The new update is fantastic. Feature X saves me so much time!",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Update",
+        "Feature X",
+        "Efficiency"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.91
+  },
+  {
+    "feedback": "Incredible value for money. Highly recommended!",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Value for Money",
+        "Recommendation"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 1.06
+  },
+  {
+    "feedback": "You guys are awesome! Problem solved in minutes.",
+    "analysis": {
+      "sentiment": "Positive",
+      "themes": [
+        "Customer Service",
+        "Problem Resolution",
+        "Speed"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.95
+  },
+  {
+    "feedback": "The app crashes every time I try to open it. Frustrating!",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "App Stability",
+        "User Experience"
+      ],
+      "complaints": [
+        "App crashes on launch"
+      ],
+      "suggestions": [
+        "Fix app crashing issue"
+      ]
+    },
+    "processing_time_seconds": 1.01
+  },
+  {
+    "feedback": "Worst customer service. Waited 2 hours for nothing.",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Customer Service",
+        "Wait Time"
+      ],
+      "complaints": [
+        "Long wait time",
+        "Unhelpful customer service"
+      ],
+      "suggestions": [
+        "Improve customer service responsiveness",
+        "Reduce wait times"
+      ]
+    },
+    "processing_time_seconds": 1.1
+  },
+  {
+    "feedback": "Price is ridiculous for this quality. Demanding refund!",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Price",
+        "Product Quality",
+        "Refund"
+      ],
+      "complaints": [
+        "High price for low quality"
+      ],
+      "suggestions": [
+        "Lower the price",
+        "Improve product quality"
+      ]
+    },
+    "processing_time_seconds": 1.1
+  },
+  {
+    "feedback": "Shipping took 3 weeks. Never ordering again.",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Shipping",
+        "Customer Loyalty"
+      ],
+      "complaints": [
+        "Shipping took too long"
+      ],
+      "suggestions": [
+        "Improve shipping speed"
+      ]
+    },
+    "processing_time_seconds": 1.06
+  },
+  {
+    "feedback": "Complete waste of money. Does not work as advertised.",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Product Performance",
+        "Value for Money",
+        "Advertising"
+      ],
+      "complaints": [
+        "Does not work as advertised",
+        "Waste of money"
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 1.19
+  },
+  {
+    "feedback": "Good product but shipping was slow. 3/5 stars.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [
+        "Product Quality",
+        "Shipping"
+      ],
+      "complaints": [
+        "Slow shipping"
+      ],
+      "suggestions": [
+        "Improve shipping speed"
+      ]
+    },
+    "processing_time_seconds": 1.01
+  },
+  {
+    "feedback": "The app is okay but needs more features.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [
+        "App Features"
+      ],
+      "complaints": [
+        "Lack of features"
+      ],
+      "suggestions": [
+        "Add more features"
+      ]
+    },
+    "processing_time_seconds": 0.98
+  },
+  {
+    "feedback": "Nice interface but too expensive for what you get.",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Interface",
+        "Pricing",
+        "Value"
+      ],
+      "complaints": [
+        "Too expensive for the value provided"
+      ],
+      "suggestions": [
+        "Lower the price or increase value offered"
+      ]
+    },
+    "processing_time_seconds": 1.26
+  },
+  {
+    "feedback": "Great quality but terrible customer support.",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Product Quality",
+        "Customer Support"
+      ],
+      "complaints": [
+        "Terrible customer support"
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.92
+  },
+  {
+    "feedback": "Average product. Nothing special, nothing bad.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [
+        "Product Quality"
+      ],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 1.14
+  },
+  {
+    "feedback": "Ok.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [],
+      "complaints": [],
+      "suggestions": []
+    },
+    "processing_time_seconds": 0.96
+  },
+  {
+    "feedback": "Why is it so expensive??? Also when will you fix the login bug that's been there for 6 months?? The app keeps crashing and I can't access my account. This is unacceptable!",
+    "analysis": {
+      "sentiment": "Negative",
+      "themes": [
+        "Pricing",
+        "Login Issues",
+        "App Stability",
+        "Account Access"
+      ],
+      "complaints": [
+        "High price",
+        "Login bug unresolved for 6 months",
+        "App crashes",
+        "Cannot access account"
+      ],
+      "suggestions": [
+        "Lower the price",
+        "Fix the login bug",
+        "Improve app stability"
+      ]
+    },
+    "processing_time_seconds": 1.37
+  },
+  {
+    "feedback": "I love everything except the price. And the shipping was slow. But quality is great. Customer service was helpful though. So mixed feelings.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [
+        "Price",
+        "Shipping",
+        "Quality",
+        "Customer Service"
+      ],
+      "complaints": [
+        "High price",
+        "Slow shipping"
+      ],
+      "suggestions": []
+    },
+    "processing_time_seconds": 1.59
+  },
+  {
+    "feedback": "Feature request: Please add dark mode. Also would love to see export functionality.",
+    "analysis": {
+      "sentiment": "Neutral",
+      "themes": [
+        "Feature Request",
+        "User Experience"
+      ],
+      "complaints": [],
+      "suggestions": [
+        "Add dark mode",
+        "Add export functionality"
+      ]
+    },
+    "processing_time_seconds": 1.07
+  }
+]

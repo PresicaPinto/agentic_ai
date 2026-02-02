@@ -1,2 +1,5 @@
-openai
-requests
+openai~=2.16.0
+requests~=2.32.5
+
+python-dotenv~=1.2.1
+azure-core~=1.38.0
