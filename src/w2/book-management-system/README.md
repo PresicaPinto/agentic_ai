@@ -66,15 +66,30 @@ book-management-system/
    - Working directory: `path/to/book-management-system`
    - Save and run!
 
-## Usage
+## 🚀 Usage
 
-### Starting the Application
+This application can be run in two ways.  
+The recommended method for a guaranteed working experience is to use the `app_combined.py` script.
+
+---
+
+### ✅ Recommended: Running the Combined File
+
+This script bundles all necessary code into a single file to avoid potential environment-specific import issues.
+
+```bash
+python app_combined.py
+```
+
+Note:
+If you encounter an ImportError when running main.py, this is likely due to a local Python path issue.
+Please use app_combined.py instead.
 
 ```bash
 python main.py
 ```
-
-### Main Menu Options
+## Starting the Application
+#### Main Menu Options
 
 ```
 ==================================================

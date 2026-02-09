@@ -5,9 +5,11 @@ A CLI-based book management system similar to movie_agent
 
 import json
 from pathlib import Path
+import sys
 from book import Book
 from storage import Storage
 
+sys.path.insert(0, str(Path(__file__).parent.absolute()))
 
 class BookManager:
     """Manages book operations - similar to MovieAgent"""
