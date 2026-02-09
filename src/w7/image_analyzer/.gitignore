@@ -1,0 +1,12 @@
+# Environment variables
+.env
+.env.*
+env/
+venv/
+.venv/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python

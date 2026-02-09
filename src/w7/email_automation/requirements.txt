@@ -1,0 +1,7 @@
+
+streamlit
+openai
+pydantic
+python-dotenv
+jinja2
+azure-cognitiveservices-speech
